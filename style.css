@@ -1,0 +1,156 @@
+:root {
+    --primary: #000000;
+    --accent: #00d2ff;
+    --text-main: #000000;
+    --bg-soft: #a60857;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-soft);
+    color: var(--text-main);
+    overflow-x: hidden;
+}
+
+/* Hero Section Refinada */
+.hero-section {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #ffffff 20%, #a60857 80%);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    position: relative;
+}
+
+.main-title h2 {
+    font-size: 5rem;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: -2px;
+    background: linear-gradient(90deg, #0000ff, #a60857, #0000ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+/* Gráfica sutil y elegante */
+.grafica-bg {
+    position: absolute;
+    bottom: 20%;
+    left: -10%;
+    width: 120%;
+    height: 80px;
+    border-bottom: 3px solid var(--accent);
+    mask-image: linear-gradient(to right, transparent, black 50%, transparent);
+    opacity: 0.3;
+    z-index: -1;
+    transform: skewY(-5deg);
+}
+
+.tagline-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: -10px;
+}
+
+.line-deco {
+    height: 1px;
+    width: 50px;
+    background-color: #ccc;
+}
+
+.tagline {
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    color: #3773a3;
+    font-size: 0.9rem;
+}
+
+/* Animaciones */
+.icon { font-size: 3.5rem; filter: drop-shadow(0 10px 10px rgba(0,0,0,0.1)); }
+
+.cohete {
+    animation: flight 5s infinite cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}
+
+@keyframes flight {
+    0% { transform: translate(0,0) rotate(0deg); }
+    20% { transform: translate(-3px, 3px) rotate(-2deg); }
+    100% { transform: translate(800px, -800px) rotate(15deg); opacity: 0; }
+}
+
+/* Tarjetas de Contenido (Formales) */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: -50px auto 100px auto;
+    padding: 0 20px;
+}
+
+.column {
+    background: var(--white);
+    padding: 40px 30px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.03);
+}
+
+.column:hover {
+    transform: translateY(-10px);
+}
+
+.header-pill h4 {
+    color: var(--primary);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    border: 1.5px solid var(--primary);
+    padding: 8px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+/* Simulación de contenido elegante */
+.line {
+    height: 4px;
+    background: #f0f0f0;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+.line.long { width: 100%; }
+.line.medium { width: 75%; }
+.line.short { width: 40%; }
+
+.lead-text {
+    font-size: 1.2rem;
+    color: #000000;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+@media (max-width: 400 px) {
+    .content-grid { grid-template-columns: 1fr; margin-top: 20px; }
+    .main-title h2 { font-size: 3rem; }
+}
+.hero-section {
+    transition: background 0.8s ease-in-out; /* Suaviza el cambio de color al cargar */
+}
